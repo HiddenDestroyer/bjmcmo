@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Path of Exile (1 and 2) Trade - Fuzzy Search",
+  "description": "Automatically inserts ~ for fuzzy searches on patheofexile.com/trade and pathofexile2.com/trade",
+  "version": "0.4.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.pathofexile.com/trade*",
+        "*://*.pathofexile2.com/trade*"
+      ],
+      "js": [
+        "fuzzySearch.js"
+      ]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{8a76216e-60d8-4960-8680-d6d5e0b428f8}"
+    }
+  }
+}
